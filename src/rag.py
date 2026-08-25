@@ -116,6 +116,7 @@ def ask(
     )
 
     return answer, documents
+
 def print_sources(
     documents,
 ) -> None:
@@ -137,6 +138,29 @@ def print_sources(
             f"- {source} "
             f"(start_index={start_index})"
         )
+
+def print_retrieved_chunks(documents) -> None:
+    print("\nRetrieved chunks:")
+
+    for index, document in enumerate(documents, start=1):
+        source = document.metadata.get(
+            "source",
+            "unknown",
+        )
+
+        start_index = document.metadata.get(
+            "start_index",
+            "unknown",
+        )
+
+        print()
+        print(f"--- Chunk {index} ---")
+        print(
+            f"Source: {source}, "
+            f"start_index={start_index}"
+        )
+        print(document.page_content)
+
 
 if __name__ == "__main__":
 
@@ -164,7 +188,12 @@ if __name__ == "__main__":
             question
         )
 
+
+        print_retrieved_chunks(documents)
+
         print("\nAnswer:")
         print(answer)
 
         print_sources(documents)
+
+
