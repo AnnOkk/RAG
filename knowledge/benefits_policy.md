@@ -1,90 +1,30 @@
-# BluePeak Systems Office and Employee Benefits Policy
+# BluePeak Systems Employee Benefits Policy
 
-## Office Hours
-
-The main office is normally open from 7:00 AM until 9:00 PM on weekdays.
-
-Employees may enter the building during office hours using their company access card.
-
-Access outside normal hours requires prior approval from a manager or the facilities team.
-
-The office is normally closed on company-observed public holidays unless specific teams have arranged alternative access.
-
-Employees who require regular access outside normal office hours should contact their manager and the facilities team rather than requesting individual exceptions each time.
-
-## Guests and Visitors
-
-Visitors must register at reception and remain accompanied by a BluePeak Systems employee while inside secured office areas.
-
-Employees expecting a visitor should provide reception with the visitor's name and expected arrival time when practical.
-
-Visitor badges must remain visible while the visitor is inside secured areas and should be returned to reception before departure.
-
-Visitors must not be given an employee access card or allowed to enter restricted technical areas without specific authorization.
-
-Employees are responsible for ensuring that their guests follow applicable office security requirements.
-
-## Meeting Rooms
-
-Meeting rooms should be reserved using the company calendar system.
-
-Employees should cancel reservations when a meeting is no longer required so that the room becomes available to others.
-
-Teams should select a room appropriate for the expected number of participants rather than reserving significantly larger rooms without a business reason.
-
-Meeting rooms should be left clean and ready for the next group.
-
-Technical problems with meeting-room equipment should be reported to the IT or facilities team.
-
-## Parking
-
-Employees who regularly drive to the office may request access to the employee parking area.
-
-Parking spaces are available on a first-come, first-served basis unless a space has been specifically reserved for accessibility reasons.
-
-Access to the parking area does not guarantee that a parking space will be available.
-
-Employees must not use spaces reserved for visitors, deliveries, or accessibility purposes unless they are authorized to do so.
-
-Vehicles left overnight for business reasons should be reported to the facilities team when required by local building procedures.
-
-## Access Cards
-
-Company access cards are assigned to individual employees and must not be shared with other people.
-
-Lost or stolen building access cards must be reported to the facilities team immediately so that the card can be disabled.
-
-Employees who forget their access card should contact reception rather than borrowing another employee's card.
-
-Access cards remain company property and must be returned when employment ends.
-
-Damaged or malfunctioning cards may be replaced by the facilities team.
-
-## Workplace Facilities
-
-Employees may use shared kitchens, break areas, and other common facilities during normal office hours.
-
-Shared areas should be left clean after use.
-
-Food stored in shared refrigerators should be labeled when appropriate and removed before it expires.
-
-Personal belongings should not be left in corridors, emergency exits, or other areas where they could create a safety hazard.
-
-Problems involving lighting, heating, air conditioning, plumbing, or office furniture should be reported to the facilities team.
-
-## Health and Wellness
+## Health Insurance
 
 Full-time employees are eligible to participate in the company health insurance plan after completing their first 30 days of employment.
 
-The company also provides an annual wellness allowance of up to $400.
+Coverage options may depend on the employee's location and the plans available in that jurisdiction.
 
-The wellness allowance may be used for approved fitness memberships, sports activities, or other health-related expenses.
+Eligible employees may be able to add a spouse, partner, or dependent children to their health insurance plan according to the rules of the local provider.
+
+Employees should contact HR for information about available plans, enrollment periods, coverage changes, and dependent eligibility.
+
+Changes to health insurance outside the normal enrollment period may require a qualifying life event.
+
+## Wellness Allowance
+
+Full-time employees receive an annual wellness allowance of up to $400.
+
+The wellness allowance may be used for approved fitness memberships, sports activities, exercise classes, or other eligible health-related expenses.
 
 The allowance cannot be exchanged for cash or added to an employee's salary.
 
 Unused wellness allowance does not carry over into the following calendar year.
 
 Employees should submit eligible wellness expenses through the company's expense system with the required supporting documentation.
+
+Expenses that exceed the annual allowance are the employee's responsibility unless another company benefit specifically covers the expense.
 
 ## Retirement Program
 
@@ -98,7 +38,9 @@ Employees should contact HR for information about enrollment periods and contrib
 
 Participation in the retirement program is subject to the eligibility rules and legal requirements applicable to the employee's location.
 
-## Employee Assistance
+Employees are responsible for selecting their own contribution level and available investment options where the plan permits individual selections.
+
+## Employee Assistance Program
 
 Employees and members of their immediate household may use the confidential employee assistance program.
 
@@ -110,34 +52,46 @@ Using the employee assistance program does not require an employee to disclose t
 
 Information shared with the assistance provider is handled according to the provider's confidentiality and privacy requirements.
 
-## Accessibility
+Use of the employee assistance program does not reduce an employee's annual wellness allowance.
 
-Employees who require workplace accommodations should contact HR or the appropriate workplace support team.
+## Life Insurance
 
-Reasonable accommodations may include adjustments to workstations, office access, equipment, or other workplace arrangements depending on individual needs.
+Eligible full-time employees receive basic company-sponsored life insurance after completing the applicable enrollment requirements.
 
-Parking spaces reserved for accessibility purposes must not be used by employees or visitors who are not authorized to use them.
+Additional voluntary coverage may be available at the employee's own expense depending on location and provider availability.
 
-Employees do not need to disclose medical information to colleagues when using an approved workplace accommodation.
+Employees are responsible for keeping their beneficiary information up to date.
 
-## Office Safety and Emergencies
+Questions about coverage amounts, beneficiaries, or optional additional coverage should be directed to HR.
 
-Employees should familiarize themselves with emergency exits and evacuation procedures for their normal workplace.
+## Professional Education Support
 
-Emergency exits, fire equipment, and evacuation routes must not be blocked.
+Professional development expenses are governed by the professional development rules described in the Employee Handbook.
 
-During an evacuation, employees should follow instructions from building safety personnel and proceed to the designated assembly area.
+Employees should use their professional development budget for approved technical courses, certifications, books, conferences, and other job-related educational materials.
 
-Employees should not re-enter the building until authorized to do so.
+The wellness allowance must not be used as an additional professional development budget.
 
-Hazards such as damaged electrical equipment, blocked exits, water leaks, or unsafe furniture should be reported to the facilities team as soon as possible.
+Employees who are unsure whether an expense belongs to the wellness or professional development program should contact HR before making the purchase.
 
-## Personal Property
+## Benefit Enrollment and Changes
 
-Employees are responsible for taking reasonable care of personal belongings brought into the office.
+Employees are responsible for completing required benefit enrollment forms within the applicable enrollment period.
 
-Valuable personal items should not be left unattended in shared or public areas.
+Some benefit selections may remain in effect until the next enrollment period unless the employee experiences a qualifying life event.
 
-Found property should be delivered to reception or the facilities team.
+Qualifying life events may include marriage, divorce, birth or adoption of a child, or certain changes in dependent coverage.
 
-The company may provide temporary storage areas or lockers where available, but employees should not use shared office storage for long-term storage of personal property.
+Employees should notify HR promptly when a life event may require a change to their benefits.
+
+Eligibility rules and enrollment deadlines may vary according to the employee's location.
+
+## Leaving the Company
+
+Eligibility for company benefits may change or end when employment with BluePeak Systems ends.
+
+Employees leaving the company should contact HR for information about the final date of coverage and any options that may be available to continue eligible benefits.
+
+Unused wellness allowance is not paid out as cash when employment ends.
+
+Retirement savings remain subject to the applicable retirement plan rules after employment ends.
