@@ -5,6 +5,8 @@ BACKEND_ROOT = Path(__file__).resolve().parent.parent
 
 KNOWLEDGE_DIR = BACKEND_ROOT / "knowledge"
 
+METADATA_FILE = KNOWLEDGE_DIR / "documents_metadata.json"
+
 
 DB_URL = (
     "postgresql+psycopg://"
@@ -30,6 +32,20 @@ TOP_K = 3
 ALLOWED_EXTENSIONS = {
     ".md",
     ".txt",
+}
+
+DOCUMENT_CATEGORIES = {
+    "HR",
+    "Security",
+    "Travel",
+    "Technical",
+}
+
+INITIAL_DOCUMENT_CATEGORIES = {
+    "employee_handbook.md": "HR",
+    "it_security_policy.md": "Security",
+    "travel_policy.md": "Travel",
+    "technical_policy.md": "Technical",
 }
 
 MAX_UPLOAD_BYTES = 1_000_000

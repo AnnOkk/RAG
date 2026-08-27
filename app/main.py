@@ -2,6 +2,7 @@ from pathlib import Path
 
 from fastapi import (
     FastAPI,
+    Form,
     HTTPException,
     UploadFile,
 )
@@ -15,15 +16,24 @@ from .config import (
     CORS_ORIGINS,
     KNOWLEDGE_DIR,
     MAX_UPLOAD_BYTES,
+    DOCUMENT_CATEGORIES
 )
 
 from .knowledge import (
     get_knowledge_files,
+    register_document,
+    load_metadata,
+    delete_document_metadata,
+    save_vector_ids
+
+
 )
 
 from .rag_service import (
     ask_question,
     rebuild_index,
+    index_document,
+    delete_document_vectors
 )
 
 from .schemas import (
@@ -62,21 +72,48 @@ def health():
 )
 def list_documents():
 
-    return [
-        DocumentInfo(
-            name=path.name,
-            size=path.stat().st_size,
+    metadata = load_metadata()
+
+    result = []
+
+    for path in get_knowledge_files():
+
+        file_metadata = metadata.get(
+            path.name,
+            {}
         )
-        for path
-        in get_knowledge_files()
-    ]
+
+        result.append(
+            DocumentInfo(
+                document_id=file_metadata.get(
+                    "document_id",
+                    ""
+                ),
+                name=path.name,
+                category=file_metadata.get(
+                    "category",
+                    ""
+                ),
+                size=path.stat().st_size,
+            )
+        )
+
+    return result
+
 @app.post(
     "/api/documents",
     response_model=IndexResponse,
 )
 def upload_document(
     file: UploadFile,
+    category: str = Form(...), #!
 ):
+    if category not in DOCUMENT_CATEGORIES:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid document category.",
+        )
+
     original_name = (
             file.filename or ""
     )
@@ -141,16 +178,41 @@ def upload_document(
         encoding="utf-8",
     )
 
-    documents, chunks = (
-        rebuild_index()
+    document_id = register_document(
+        filename,
+        category,
     )
 
+    chunks, vector_ids = index_document(
+        filename=filename,
+        content=content,
+        document_id=document_id,
+        category=category,
+    )
+
+    save_vector_ids(
+        filename,
+        vector_ids,
+    )
+
+    documents = len(
+        get_knowledge_files()
+    )
 
     return IndexResponse(
+        document_id=document_id,
         filename=filename,
+        category=category,
         documents=documents,
         chunks=chunks,
     )
+
+@app.delete(
+    "/api/documents/{filename}"
+)
+@app.delete(
+    "/api/documents/{filename}"
+)
 
 @app.delete(
     "/api/documents/{filename}"
@@ -167,7 +229,6 @@ def delete_document(
     )
 
     if not path.exists():
-
         raise HTTPException(
             status_code=404,
             detail="Document not found.",
@@ -177,24 +238,58 @@ def delete_document(
         path.suffix.lower()
         not in ALLOWED_EXTENSIONS
     ):
-
         raise HTTPException(
             status_code=400,
             detail="Invalid document.",
         )
 
+    metadata = load_metadata()
+
+    file_metadata = metadata.get(
+        safe_name
+    )
+
+    if not file_metadata:
+        raise HTTPException(
+            status_code=404,
+            detail="Document metadata not found.",
+        )
+
+    document_id = file_metadata.get(
+        "document_id"
+    )
+
+    vector_ids = file_metadata.get(
+        "vector_ids",
+        []
+    )
+
+    if not document_id:
+        raise HTTPException(
+            status_code=400,
+            detail="Document ID is missing.",
+        )
+
+    if not vector_ids:
+        raise HTTPException(
+            status_code=400,
+            detail="Document vector IDs are missing.",
+        )
+
+    delete_document_vectors(
+        vector_ids
+    )
+
     path.unlink()
 
-    documents, chunks = (
-        rebuild_index()
+    delete_document_metadata(
+        safe_name
     )
 
     return {
         "deleted": safe_name,
-        "documents": documents,
-        "chunks": chunks,
+        "document_id": document_id,
     }
-
 @app.post(
     "/api/ask",
     response_model=AskResponse,
@@ -205,7 +300,8 @@ def ask(
 
     answer, sources = (
         ask_question(
-            request.question
+            request.question,
+            request.category,
         )
     )
 

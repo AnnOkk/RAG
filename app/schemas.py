@@ -6,6 +6,7 @@ class AskRequest(BaseModel):
         min_length=1,
         max_length=2000,
     )
+    category: str | None = None
 
 
 class SourceInfo(BaseModel):
@@ -19,11 +20,15 @@ class AskResponse(BaseModel):
 
 
 class DocumentInfo(BaseModel):
+    document_id: str
     name: str
+    category: str
     size: int
 
 
 class IndexResponse(BaseModel):
+    document_id: str
     filename: str
+    category: str
     documents: int
     chunks: int
