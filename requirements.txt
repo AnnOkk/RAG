@@ -1,5 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
 langchain
 langchain-ollama
 langchain-postgres
 langchain-text-splitters
 psycopg[binary]
+
