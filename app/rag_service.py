@@ -1,3 +1,5 @@
+import time
+
 from langchain_core.documents import Document
 from langchain_core.output_parsers import (
     StrOutputParser,
@@ -172,11 +174,19 @@ def ask_question(
         documents
     )
 
+    start = time.perf_counter()
+
     answer = answer_chain.invoke(
         {
             "context": context,
             "question": question,
         }
+    )
+
+    elapsed = time.perf_counter() - start
+
+    print(
+        f"Generation time: {elapsed:.2f} seconds"
     )
 
     sources = []
